@@ -17,18 +17,18 @@
     "test": "pnpm --filter @sulba/lab pyodide && vitest run --dir src"
   },
   "dependencies": {
-    "@markdoc/markdoc": "0.5.10",
+    "@markdoc/markdoc": "0.7.0",
     "@sulba/lab": "workspace:*",
     "@sulba/ui": "workspace:*",
     "fontkit": "2.0.4",
-    "temml": "0.14.0",
+    "temml": "0.14.1",
     "yaml": "2.9.1",
     "zod": "4.6.7"
   },
   "devDependencies": {
     "@types/fontkit": "2.0.9",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.5",
     "typescript": "6.0.3",
-    "vitest": "5.0.5"
+    "vitest": "5.1.2"
   }
 }
